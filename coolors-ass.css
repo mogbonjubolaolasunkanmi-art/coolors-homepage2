@@ -1,0 +1,248 @@
+body {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+}
+
+button {
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  /* background-color: cadetblue; */
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 50px;
+  align-items: center;
+}
+
+.logoImg {
+  /* background-color: red; */
+  img {
+    width: 200px;
+  }
+}
+
+.navs {
+  display: flex;
+  /* background-color: aqua; */
+  gap: 25px;
+  align-items: center;
+  cursor: pointer;
+
+  button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background-color: #1d4ed8;
+    color: white;
+    border-radius: 8px;
+  }
+}
+.hamham {
+  width: 30px;
+  display: none;
+}
+
+.heroButtons {
+  button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background-color: #1d4ed8;
+    color: white;
+    border-radius: 8px;
+  }
+}
+.hero-image img {
+  width: 500px;
+}
+.hero {
+  display: flex;
+  padding: 30px 150px;
+  /* background-color: blue; */
+  /* justify-content: space-between; */
+}
+.hero-tni {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  gap: 60px;
+  /* justify-content: center;
+  gap: 60px; */
+}
+.hero h1 {
+  font-size: 90px;
+  line-height: 0.9;
+}
+.hero p {
+  font-size: 20px;
+}
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background-color: #1d4ed8;
+  color: white;
+  border-radius: 8px;
+
+  /* gap: 20px;
+  background-color: blue; */
+}
+.second-text {
+  display: flex;
+  padding: 30px 50px;
+  justify-content: space-between;
+}
+.second-text p {
+  font-size: 25px;
+}
+.second-text img {
+  width: 600px;
+}
+.green-img {
+  /* background-color: aquamarine; */
+  margin-top: 60px;
+}
+.sec-section-text {
+  color: grey;
+  text-align: center;
+}
+.container {
+  display: flex;
+  padding-top: 50px;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.first-card {
+  background-color: #a4dde8;
+  width: 350px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 30px;
+  color: #3b82f6;
+}
+.container h1 {
+  font-size: 40px;
+}
+.bot-text {
+  display: flex;
+  justify-content: space-between;
+}
+.second-card {
+  background-color: #95b1de;
+  width: 350px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 30px;
+  color: #1d4ed8;
+}
+.third-card {
+  background-color: #b083db;
+  width: 350px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 30px;
+  color: #7c33c0;
+}
+.third-card .bot-text {
+  margin-top: 80px;
+}
+.sixth-card .bot-text {
+  margin-top: 65px;
+}
+.eighth-card .bot-text {
+  margin-top: 20px;
+}
+
+.container img {
+  width: 20px;
+  color: blueviolet;
+}
+.fourth-card {
+  background-color: rgb(177, 85, 137);
+  width: 350px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 30px;
+  color: rgb(231, 23, 57);
+}
+.fifth-card {
+  background-color: #f29090;
+  width: 350px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 30px;
+  color: #ef4444;
+}
+.sixth-card {
+  background-color: #eda571;
+  width: 350px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 30px;
+  color: #f97316;
+}
+.seventh-card {
+  background-color: #e9cf81;
+  width: 350px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 30px;
+  color: #eab308;
+}
+.eighth-card {
+  background-color: #80eca8;
+  width: 350px;
+  height: 250px;
+  border-radius: 20px;
+  padding: 30px;
+  color: #16a34a;
+}
+.third-section-text {
+  color: grey;
+  text-align: center;
+}
+.container-two {
+  display: flex;
+  gap: 30px;
+  /* justify-content: space-around; */
+  justify-content: center;
+  padding: 30px;
+}
+.first-box {
+  background-color: #e5e5e5;
+  width: 400px;
+  height: 200px;
+  border-radius: 20px;
+  padding: 10px;
+}
+.first-box h1 {
+  font-size: 40px;
+}
+.sec-container-two {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  padding: 15px;
+}
+@media (max-width: 768px) {
+  .navs {
+    display: none;
+  }
+
+  .hamham {
+    display: block;
+  }
+}
+@media (max-width: 1000px) {
+  .heroText {
+    text-align: center;
+    h1 {
+      font-size: 40px;
+    }
+  }
+}
