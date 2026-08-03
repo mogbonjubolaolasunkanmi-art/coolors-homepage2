@@ -32,13 +32,14 @@ header {
   button {
     padding: 10px 15px;
     font-size: 16px;
-    border: none;
-    outline: none;
-    background-color: #1d4ed8;
-    color: white;
-    border-radius: 8px;
+    /* border: none;
+    outline: none; */
+    /* background-color: #1d4ed8;
+    color: white; */
+    /* border-radius: 8px; */
   }
 }
+
 .hamham {
   width: 30px;
   display: none;
@@ -90,6 +91,15 @@ button {
 
   /* gap: 20px;
   background-color: blue; */
+}
+.sign-btn {
+  background-color: gray;
+  color: white;
+  border-radius: 8px;
+}
+.sign-btn1 {
+  background-color: blue;
+  color: white;
 }
 .second-text {
   display: flex;
