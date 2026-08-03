@@ -93,13 +93,19 @@ button {
   background-color: blue; */
 }
 .sign-btn {
-  background-color: gray;
-  color: white;
+  background-color: white;
+  color: gray;
   border-radius: 8px;
 }
 .sign-btn1 {
   background-color: blue;
   color: white;
+}
+.btn-two {
+  background-color: rgba(240, 255, 255, 0.952);
+  color: gray;
+  border-radius: 8px;
+  /* outline: 2px; */
 }
 .second-text {
   display: flex;
@@ -135,6 +141,9 @@ button {
   padding: 30px;
   color: #3b82f6;
 }
+.first-card:hover {
+  background-color: rgb(142, 206, 184);
+}
 .container h1 {
   font-size: 40px;
 }
@@ -150,6 +159,9 @@ button {
   padding: 30px;
   color: #1d4ed8;
 }
+.second-card:hover {
+  background-color: blueviolet;
+}
 .third-card {
   background-color: #b083db;
   width: 350px;
@@ -157,6 +169,9 @@ button {
   border-radius: 20px;
   padding: 30px;
   color: #7c33c0;
+}
+.third-card:hover {
+  background-color: purple;
 }
 .third-card .bot-text {
   margin-top: 80px;
@@ -180,6 +195,12 @@ button {
   padding: 30px;
   color: rgb(231, 23, 57);
 }
+.fourth-card:hover{
+  background-color: rgba(255, 105, 180, 0.733);
+}
+.fifth-card:hover{
+  background-color: rgb(201, 35, 118);
+}
 .fifth-card {
   background-color: #f29090;
   width: 350px;
@@ -196,6 +217,9 @@ button {
   padding: 30px;
   color: #f97316;
 }
+.sixth-card:hover{
+  background-color: rgb(235, 82, 27);
+}
 .seventh-card {
   background-color: #e9cf81;
   width: 350px;
@@ -204,6 +228,9 @@ button {
   padding: 30px;
   color: #eab308;
 }
+.seventh-card:hover{
+  background-color: rgb(204, 204, 5);
+}
 .eighth-card {
   background-color: #80eca8;
   width: 350px;
@@ -211,6 +238,9 @@ button {
   border-radius: 20px;
   padding: 30px;
   color: #16a34a;
+}
+.eighth-card:hover{
+  background-color: rgb(161, 233, 54);
 }
 .third-section-text {
   color: grey;
@@ -247,6 +277,7 @@ button {
   .hamham {
     display: block;
   }
+
 }
 @media (max-width: 1000px) {
   .heroText {
@@ -256,3 +287,12 @@ button {
     }
   }
 }
+/* @media (max-width: 320px) {
+  .second-text {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: red;
+  }
+} */
